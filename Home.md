@@ -1,5 +1,9 @@
 Welcome to the SYS-265-Team04-Final-Project wiki!
 
-Build documentation is available [here](./build-docs.md).
+## [Build Docs](Build Docs)
 
-Build RVTM is available [here](./rvtm.md).
+Build documentation is available [here](Build Docs).
+
+## [RVTM](RVTM)
+
+Build RVTM is available [here](RVTM).
