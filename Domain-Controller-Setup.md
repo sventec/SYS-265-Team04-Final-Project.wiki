@@ -54,4 +54,4 @@ At this point initial setup of DC1 and DC2 is complete. Proceed with the install
 
 ## Final Configuration
 
-After MGMT1 is configured and DC1 & DC2 have been added to Server Manager, promote DC2 to a domain controller within Server Manager if prompted. The default settings can be used.
+After MGMT1 is configured and DC1 & DC2 have been added to Server Manager, promote DC2 to a domain controller within Server Manager if prompted. The default settings can be used, but be sure to set a secure DSRM password.
