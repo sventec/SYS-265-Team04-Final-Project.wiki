@@ -31,12 +31,18 @@ Then, on **DC1 only**, execute the following Powershell command to create a new 
 Install-ADDSForest -DomainName fosc.local
 ```
 
-This will restart DC1 once the installation process has completed. After this restart, execute the following commands on **DC1 only** to create a named admin user for the domain:
+This will restart DC1 once the installation process has completed.
+
+### User Creation
+
+After this restart, execute the following commands on **DC1 only** to create a named admin user for the domain:
 
 ```powershell
 New-ADUser fosc-adm -AccountPassword(Read-Host -AsSecureString "Passwd") -Enabled $true
 Add-ADGroupMember -Identity "Domain Admins" -Members fosc-adm
 ```
+
+### Redundant DC Creation
 
 Now, execute the following Powershell command on **DC2 only** to add it as a secondary ADDS and DNS server to the domain:
 
@@ -44,4 +50,8 @@ Now, execute the following Powershell command on **DC2 only** to add it as a sec
 Install-ADDSDomainController -InstallDns -Credential (Get-Credential "FOSC\fosc-adm") -DomainName "fosc.local"
 ```
 
-At this point initial setup of DC1 and DC2 is complete.
+At this point initial setup of DC1 and DC2 is complete. Proceed with the installation and configuration of services on MGMT1.
+
+## Final Configuration
+
+After MGMT1 is configured and DC1 & DC2 have been added to Server Manager, promote DC2 to a domain controller within Server Manager if prompted. The default settings can be used.
