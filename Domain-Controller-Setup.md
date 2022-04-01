@@ -2,4 +2,46 @@
 
 Each of the commands & steps specified below should be repeated on both DC1 **and** DC2, unless otherwise specified in that section.
 
-## Initial setup
+## Initial Setup
+
+### Connectivity
+
+Use the `sconfig` utility to set the following:
+
+- Hostname: dc01-fosc and dc02-fosc, respectively
+- IP: Static IPs as specified in the build specification
+- DNS & Gateway: Pointed to FW1's IP address, DNS pointed to DC1 on DC2
+- Windows Updates: Manual
+
+Following this, restart each DC to apply the hostname changes.
+
+### ADDS Installation
+
+On each DC, start Powershell by executing `powershell`.
+
+Within Powershell, execute the following:
+
+```powershell
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
+
+Then, on **DC1 only**, execute the following Powershell command to create a new domain:
+
+```powershell
+Install-ADDSForest -DomainName fosc.local
+```
+
+This will restart DC1 once the installation process has completed. After this restart, execute the following commands on **DC1 only** to create a named admin user for the domain:
+
+```powershell
+New-ADUser fosc-adm -AccountPassword(Read-Host -AsSecureString "Passwd") -Enabled $true
+Add-ADGroupMember -Identity "Domain Admins" -Members fosc-adm
+```
+
+Now, execute the following Powershell command on **DC2 only** to add it as a secondary ADDS and DNS server to the domain:
+
+```powershell
+Install-ADDSDomainController -InstallDns -Credential (Get-Credential "FOSC\fosc-adm") -DomainName "fosc.local"
+```
+
+At this point initial setup of DC1 and DC2 is complete.
