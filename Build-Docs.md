@@ -13,4 +13,4 @@ Each page linked below contains the documentation required to stand up the box f
 
 ## Network Diagram
 
-..WIP..
+![image](https://user-images.githubusercontent.com/18218761/161355161-d07db438-7e8c-4ebd-9abb-d6dc17c80229.png)
