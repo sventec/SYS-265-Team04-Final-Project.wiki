@@ -4,4 +4,4 @@ Prior to completing the below installation and setup steps, it's possible that a
 
 ## Initial setup
 
-..WIP..
+Using the `sconfig` command in a command prompt, set the **hostname**, **IP address**, and **Primary DNS address**. Set **Windows Update Settings** to Manual. 
