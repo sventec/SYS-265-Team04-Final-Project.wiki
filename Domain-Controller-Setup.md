@@ -10,7 +10,7 @@ Use the `sconfig` utility to set the following:
 
 - Hostname: dc01-fosc and dc02-fosc, respectively
 - IP: Static IPs as specified in the build specification
-- DNS & Gateway: Pointed to FW1's IP address, DNS pointed to DC1 on DC2
+- DNS & Gateway: Pointed to FW1's IP address, DNS pointed to DC1 on DC2 with the alternate as FW1
 - Windows Updates: Manual
 
 Following this, restart each DC to apply the hostname changes.
