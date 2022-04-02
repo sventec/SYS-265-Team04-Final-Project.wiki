@@ -4,15 +4,32 @@ Prior to completing the below installation and setup steps, it's possible that a
 
 ## Initial setup
 
-Open the command prompt using the search bar on the desktop
+### IP address, DNS address, and Hostname Configuration
+Open the **command prompt** using the search bar on the desktop
 
-type the command `sconfig` and hit enter. A blue screen should appear. 
+type the command `sconfig` and hit enter. A blue or black screen with numbered options should appear. 
 
-using the navigation menu prompted, set the system hostname using the something option.
+Using the navigation menu prompted, set the IP address using the **Network Settings** option.
 
-set the IP address using the something option.
+Select the network adapter to configure, and use the **first two options** in the prompted menu to set the **IP address** along with its **subnet address**, and the primary **DNS address**.
 
-set the DNS address using the something option.
+Set the **system hostname** using the **Computer Name** option.
+
+### Once the hostname is set, an **automatic restart** should be prompted.
+
+Once set, **Return to Main Menu** with the "4" key
+
+If not set by default, set** Windows Update Settings** to Manual.
+
+**Exit** to the command line by using the "15)" option.
+
+The computer should now be able to ping other devices on your network by IP and hostname. 
+
+ 
+
+
+
+Set the DNS address using the something option.
 
 
 
