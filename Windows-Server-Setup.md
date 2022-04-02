@@ -29,6 +29,8 @@ Using the navigation menu prompted:
 
 3. Set the **system hostname** using the **Computer Name** option (`option 2`)
 
+    _**i.**_ A domain Administrator's credentials will be required to change the hostname if that computer is already Domain joined.
+
 
 ***
 
