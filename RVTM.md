@@ -1,6 +1,4 @@
-# RVTM
-
-## Matrix
+# RVTM - Matrix
 
 | Requirement | Description | Test |
 | ----------- | ----------- | ---- |
