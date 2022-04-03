@@ -12,24 +12,24 @@ type the command `sconfig` and hit enter. A blue or black screen with numbered o
 Using the navigation menu prompted:
 1. Set the IP address using the **Network Settings** option (`option 8`)
 
-    i. Select the network adapter to configure
+        i. Select the network adapter to configure
 
-   ii. Set the **IP address** along with its **subnet address** as prompted
+        ii. Set the **IP address** along with its **subnet address** as prompted
 
-   iii. Set the primary **DNS address** as prompted
+        iii. Set the primary **DNS address** as prompted
 
-   iv. Return to Main Menu (`option 4`)
+        iv. Return to Main Menu (`option 4`)
 
 2. If not set by default, set **Windows Update Settings** to Manual (`option 5`)
     
-    i. Enter "M" in the prompt to specify Manual Updates
+        i. Enter "M" in the prompt to specify Manual Updates
     
-    ii. A pop-up should appear confirming Manual Updates
+        ii. A pop-up should appear confirming Manual Updates
 
 
 3. Set the **system hostname** using the **Computer Name** option (`option 2`)
 
-    i. A domain Administrator's credentials will be required to change the hostname if that computer is already Domain joined.
+        i. A domain Administrator's credentials will be required to change the hostname if that computer is already Domain joined.
 
 
 ***
@@ -45,11 +45,11 @@ _After Reboot, **re-enter into sconfig** through the command prompt. Your Comput
 
 4. Join the computer to the **Domain** with the **Domain/Workgroup** option (`option 1`)
 
-    i. Enter "D" to specify Domain joining
+        i. Enter "D" to specify Domain joining
     
-    ii. Enter the name and suffix of the domain (domainname.com)
+        ii. Enter the name and suffix of the domain (domainname.com)
    
-    iii. Enter the username and password of a **Domain Administrator account**
+        iii. Enter the username and password of a **Domain Administrator account**
 
    _A pop-up should appear welcoming you to the domain_
 
