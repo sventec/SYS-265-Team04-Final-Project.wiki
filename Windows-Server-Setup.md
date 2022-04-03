@@ -7,7 +7,7 @@ Prior to completing the below installation and setup steps, it's possible that a
 ### IP address, DNS address, and Hostname Configuration
 Open the **command prompt** using the search bar on the desktop
 
-type the command `sconfig` and hit enter. A blue or black screen with numbered options should appear
+Enter the command `sconfig`. A blue or black screen with numbered options should appear
 
 Using the navigation menu prompted:
 1. Set the IP address using the **Network Settings** option (`option 8`)
