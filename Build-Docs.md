@@ -13,6 +13,6 @@ Each page linked below contains the documentation required to stand up the box f
 
 ## Network Diagram
 
-![image](https://user-images.githubusercontent.com/18218761/161355161-d07db438-7e8c-4ebd-9abb-d6dc17c80229.png)
+![image](https://user-images.githubusercontent.com/18218761/161408461-089a164a-aa94-4fa2-baa3-db0dffd73ae6.png)
 
-[Code for network diagram](https://www.planttext.com/?text=ZP9HIyCm58NV-okkVV19OXE7GuQmqU0Sk25KsOFwK9QhXgr9kObMaFrtaofIweQxRpcSxoGdoTZvalnRjKcE_2jM25L9BZ6DqkKBV2O01drZQGqpuv72eXNZN2qvF9HA4Je7bv3oZ6MC3vd81kdJA9Ys7VfcilW5LtPZAHArDkjqzADsauQ2yNF6sSUf60J3dWsPI4z0eLkHhhss9ch1ysYWVYxGEFm-HXoPzr2-Wmscm1P8xqWWCdu1kIKCqaJA0ev1BefkekWbdkrA58Sdzjh9w_psRs9RRwcDieq3ddLeSGWjzj3pwVpk_yjjNRr2q_jPZ6cVUvkCqQZmbxu0)
+[Code for network diagram](https://www.planttext.com/?text=ZP9HIyCm58NV-okkVV19OXABGyPWeyKvS4EeiWVTGrck6hOc9ObMaFrtaofIiWrstt8utqbEah5rbN4VzJOvS-zO8zILiObgXQpUu3i1KEXQRJOmKmwDNtHYcDibW-TA28FMmWXIHWabR40upTBLq9jsFVf-ilW7rtghJI0QgJRfy4_j9mquOTU4aQzBddd3aGq9Joz0e5qRsJYfLT2yvqL1yrgYilXxZ3157g7i0EjDdYtHVA81JjaDvDgWboP5KS8v58kodyYZnAj3YVpqnAXTSPS_x2TszPPI2TrQOBH7yrDeVeIUJ-UFyGrb-tndYnfDdsOXftllNJ969Vnd-W40)
