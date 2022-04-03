@@ -57,8 +57,13 @@ _The computer should now be able to ping other devices on your network by IP and
 
 
 
+## DNS Records
 
+**Note: Forward DNS Records for Both Domain Controllers, and MGMT should automatically be created**
  
+1. Create a forward lookup for each machine active on your network.
+2. Before you are able to create reverse lookups for these machines we need to create a zone. To do so enter the appropriate Zone IP.
+3. Then you can simply create the reverse lookups by going into each forward lookup and unchecking (applying) and rechecking (applying) the "Update the Associated PTR Record". If this does not work you will have to manually create them in the reverse lookup folder.
 
 
 
