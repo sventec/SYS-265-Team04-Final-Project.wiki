@@ -11,7 +11,7 @@ The following should be set using `nmtui` and other standard programs, as done m
 
 ### Deployer User Creation
 
-Then, create a `deployer` user and add it to the whell/sudo group.
+Then, create a `deployer` user and add it to the wheel/sudo group.
 
 Finally, create the file `/etc/sudoers.d/deployer` and add the following line to the file, on each machine:
 
