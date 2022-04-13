@@ -4,8 +4,8 @@
 
 The following should be set using `nmtui` and other standard programs, as done many times previously in SYS-265:
 
-- Hostname: `dhcp1-fosc` and `dhcp2-fosc`, respectively
-- IP: `172.16.1.10`, `172.16.1.11`
+- Hostname: `util-fosc`
+- IP/CIDR: `172.16.1.15/24`
 - Gateway: `172.16.1.2`
 - DNS: Primary `172.16.1.12`, Secondary `172.16.1.13`
 
