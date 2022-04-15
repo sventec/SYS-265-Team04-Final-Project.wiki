@@ -1,5 +1,6 @@
 ## Table of Contents
 
+- [Home](Home)
 - [RVTM](RVTM)
   - [Test 1](Test-One)
 - [Build Docs](Build-Docs)
