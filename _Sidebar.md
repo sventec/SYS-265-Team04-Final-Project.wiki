@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [RVTM](RVTM)
+  - [Test 1](Test-One)
 - [Build Docs](Build-Docs)
   - [Network Diagram](Build-Docs#network-diagram)
   - [FW1](Firewall-Setup)
@@ -10,5 +11,3 @@
   - [MGMT2](Ubuntu-Server-Setup)
   - [DHCP1, DHCP2](DHCP-Server-Setup)
   - [util](Domain-Joined-Linux-Setup)
-- Tests
-  - [Test 1](Test-One)
