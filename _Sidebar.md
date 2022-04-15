@@ -10,3 +10,5 @@
   - [MGMT2](Ubuntu-Server-Setup)
   - [DHCP1, DHCP2](DHCP-Server-Setup)
   - [util](Domain-Joined-Linux-Setup)
+- Tests
+  - [Test 1](Test-One)
