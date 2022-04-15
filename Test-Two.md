@@ -12,4 +12,4 @@ Test two is a test of the redundant DHCP capabilities of DHCP1 + DHCP2.
     2. `ipconfig /renew`
 4. Test internet connectivity by performing a `ping` to an external address or domain, such as `ping champlain.edu`
 5. If the machine was able to successfully request and obtain a new DHCP lease, and is able to access the internet at this stage, redundant DHCP has been properly configured.
-6. As a final step, remember to reconnect the network adapter or restore power to the disconnected DHCP server from Step 1.
+6. As a final step, be sure to reconnect the network adapter or restore power to the disconnected DHCP server from Step 1.
