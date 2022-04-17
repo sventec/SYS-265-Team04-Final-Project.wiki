@@ -42,13 +42,13 @@ Escape* `;wq`
 
 ## Test the Network Configuration
 
-**_i._** Use the command `netplan try` you should get a warning saying system.md is stopping (_may need to use root access!_) 
+    i. Use the command `netplan try` you should get a warning saying system.md is stopping (_may need to use root access!_) 
 
-**_ii._** Press **Enter** to accept the new configuration
+    ii. Press **Enter** to accept the new configuration
 
-**_iii._** Lets confirm the configuration is saved. Run `netplan apply`
+    iii. Lets confirm the configuration is saved. Run `netplan apply`
 
-**_iv._** Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
+    iv. Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
 
 ## Installing Ansible
 
@@ -60,7 +60,8 @@ Check the succesful Ansible installation
 
 `ansible --version`
 
-your output should be **similar to below**
+- Output should include a similar version number as below **similar to below**
+
 ![image](https://user-images.githubusercontent.com/71137013/163702730-09ca7e9a-14db-427c-bffa-326d6fe6d519.png)
 
 Create an **SSH authentication key** with the following command
