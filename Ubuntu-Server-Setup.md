@@ -1,19 +1,83 @@
-Network Configuration
+## System/Network Configuration
 
-Locate the 00-installer-config file in the /etc/netplan folder 
 
-Use root privileges to configure the following in the netplan configuration file: 
 
-`network:
-  version: 2
-  renderer: networkd
-  ethernets:
-    <INTERFACE>:
-      addresses:
-        - <IP>/<CIDR>
-      gateway4: <GATEWAY IP>
-      nameservers:
-          search: [<SEARCH DOMAIN>]
-          addresses: [<DNS IP 1>]`
+Before we do anything, lets set the computer hostname to our liking 
+
+- Using **vim**, edit the hostname file in _/etc/hostname_ and change it 
+
+`sudo vi /etc/hostname`
+
+- Using **vim**, edit the hosts file in _/etc/hosts_ and replace any and instances of your old hostname with the new one
+
+`sudo vi /etc/hosts`
+
+**run a reboot for the new hostname to take affect**
+
+`sudo reboot`
+
+run `hostname` to confirm the changed hostname
+
+## Netplan Configuration
+
+Locate the **00-installer-config** file in the **/etc/netplan** folder 
+
+Using **vim and root privileges**, configure the following in the _netplan configuration file_ (sudo vi filename)
+
+    network:                                                     /etc/netplan/00-installer-config.yahml
+      version: 2
+      renderer: networkd
+      ethernets:
+        <INTERFACE>:
+          addresses:
+            - <IP>/<CIDR>
+          gateway4: <GATEWAY IP>
+          nameservers:
+              search: [<SEARCH DOMAIN>]
+              addresses: [<DNS IP 1>]
+
+_Save and quit the file_ 
+
+Escape* `;wq`
+
+## Test the Network Configuration
+
+**_i._** Use the command `netplan try` you should get a warning saying system.md is stopping (_may need to use root access!_) 
+
+**_ii._** Press **Enter** to accept the new configuration
+
+**_iii._** Lets confirm the configuration is saved. Run `netplan apply`
+
+**_iv._** Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
+
+## Installing Ansible
+
+Install Ansible with the following command 
+
+`sudo apt install ansible sshpass python3-paramiko`
+
+Check the succesful Ansible installation
+
+`ansible --version`
+
+your output should be **similar to below**
+![image](https://user-images.githubusercontent.com/71137013/163702730-09ca7e9a-14db-427c-bffa-326d6fe6d519.png)
+
+Create an **SSH authentication key** with the following command
+
+`ssh-keygen`
+
+Using the created key and ssh **copy id command**, _send the key_ to the deployment computers/users you want
+
+`ssh-copy-id user@hostname-of-deployer`
+
+
+
+
+
+
+
+
+
 
 
