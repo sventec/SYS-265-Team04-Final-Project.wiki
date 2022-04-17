@@ -1,4 +1,4 @@
-## System/Network Configuration
+# System/Network Configuration
 
 
 
@@ -50,7 +50,7 @@ Escape* `;wq`
 
     iv. Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
 
-## Installing Ansible
+# Installing Ansible
 
 Install Ansible with the following command 
 
