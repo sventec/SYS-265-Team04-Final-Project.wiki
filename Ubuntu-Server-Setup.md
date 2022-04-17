@@ -1,62 +1,84 @@
-System/Network Configuration
-Before we do anything, lets set the computer hostname to our liking
+# System/Network Configuration
 
-Using vim, edit the hostname file in /etc/hostname and change it
-sudo vi /etc/hostname
 
-Using vim, edit the hosts file in /etc/hosts and replace any and instances of your old hostname with the new one
-sudo vi /etc/hosts
 
-run a reboot for the new hostname to take affect
+Before we do anything, lets set the computer hostname to our liking 
 
-sudo reboot
+- Using **vim**, edit the hostname file in _/etc/hostname_ and change it 
 
-run hostname to confirm the changed hostname
+`sudo vi /etc/hostname`
 
-Netplan Configuration
-Locate the 00-installer-config file in the /etc/netplan folder
+- Using **vim**, edit the hosts file in _/etc/hosts_ and replace any and instances of your old hostname with the new one
 
-Using vim and root privileges, configure the following in the netplan configuration file (sudo vi filename)
+`sudo vi /etc/hosts`
 
-network:                                                     /etc/netplan/00-installer-config.yahml
-  version: 2
-  renderer: networkd
-  ethernets:
-    <INTERFACE>:
-      addresses:
-        - <IP>/<CIDR>
-      gateway4: <GATEWAY IP>
-      nameservers:
-          search: [<SEARCH DOMAIN>]
-          addresses: [<DNS IP 1>]
-Save and quit the file
+**run a reboot for the new hostname to take affect**
 
-Escape* ;wq
+`sudo reboot`
 
-Test the Network Configuration
-i. Use the command `netplan try` you should get a warning saying system.md is stopping (_may need to use root access!_) 
+run `hostname` to confirm the changed hostname
 
-ii. Press **Enter** to accept the new configuration
+## Netplan Configuration
 
-iii. Lets confirm the configuration is saved. Run `netplan apply`
+Locate the **00-installer-config** file in the **/etc/netplan** folder 
 
-iv. Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
-Installing Ansible
-Install Ansible with the following command
+Using **vim and root privileges**, configure the following in the _netplan configuration file_ (sudo vi filename)
 
-sudo apt install ansible sshpass python3-paramiko
+    network:                                                     /etc/netplan/00-installer-config.yahml
+      version: 2
+      renderer: networkd
+      ethernets:
+        <INTERFACE>:
+          addresses:
+            - <IP>/<CIDR>
+          gateway4: <GATEWAY IP>
+          nameservers:
+              search: [<SEARCH DOMAIN>]
+              addresses: [<DNS IP 1>]
+
+_Save and quit the file_ 
+
+Escape* `;wq`
+
+## Test the Network Configuration
+
+    i. Use the command `netplan try` you should get a warning saying system.md is stopping (_may need to use root access!_) 
+
+    ii. Press **Enter** to accept the new configuration
+
+    iii. Lets confirm the configuration is saved. Run `netplan apply`
+
+    iv. Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
+
+# Installing Ansible
+
+Install Ansible with the following command 
+
+`sudo apt install ansible sshpass python3-paramiko`
 
 Check the succesful Ansible installation
 
-ansible --version
+`ansible --version`
 
-Output should include a similar version number as below similar to below
-image
+- Output should include a similar version number as below **similar to below**
 
-Create an SSH authentication key with the following command
+![image](https://user-images.githubusercontent.com/71137013/163702730-09ca7e9a-14db-427c-bffa-326d6fe6d519.png)
 
-ssh-keygen
+Create an **SSH authentication key** with the following command
 
-Using the created key and ssh copy id command, send the key to the deployment computers/users you want
+`ssh-keygen`
 
-ssh-copy-id user@hostname-of-deployer
+Using the created key and ssh **copy id command**, _send the key_ to the deployment computers/users you want
+
+`ssh-copy-id user@hostname-of-deployer`
+
+
+
+
+
+
+
+
+
+
+
