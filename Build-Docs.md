@@ -13,8 +13,8 @@ Each page linked below contains the documentation required to stand up the box f
 - [MGMT2](Ubuntu-Server-Setup) - Ubuntu 20.04 Cloud Server
 - [DHCP1, DHCP2](DHCP-Server-Setup) - CentOS 7
 - [util](Domain-Joined-Linux-Setup) - CentOS 7, Domain joined
-- [DFS1, DFS2](DFS-Server-Setup) - Windows Server **??**
-- [docker](Docker-Server-Setup) - CentOS 7 **??**
+- [DFS1, DFS2](DFS-Server-Setup) - Windows Server 2019 Core
+- [docker](Docker-Server-Setup) - Ubuntu 20.04 Cloud Server
 
 ## Network Diagram
 
