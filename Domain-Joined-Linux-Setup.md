@@ -35,10 +35,10 @@ realm list
 
 ## Adding Security Group to Sudoers
 
-To allow the `linux-admins` security group to sudo on this box, as detailed in the project requirements, we must edit `/etc/sudoers`, appending the following line to the bottom of the file:
+To allow the `linux-admins` security group to sudo on this box, as detailed in the project requirements, we must edit `/etc/sudoers` (using `visudo`), appending the following line to the bottom of the file:
 
 ```
-%fosc\linux-admins      ALL=(ALL) ALL
+%fosc.local\\linux-admins      ALL=(ALL) ALL
 ```
 
 As done previously in SYS-265, use Active Directory Users and Computers to ensure that the linux-admins group has been created, and assign it to the named admin user.
