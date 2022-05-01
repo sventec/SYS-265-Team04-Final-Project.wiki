@@ -10,9 +10,9 @@
 | 5 | [MGMT1](Windows-Server-Setup), [DC1, DC2](Domain-Controller-Setup), [DFS1, DFS2](DFS-Server-Setup) and your [workstations](Windows-Workstation-Setup) represent your Active Directory Infrastructure.  The domain name is `fosc.local`.  Join all Windows systems to the domain and at least one of your Linux systems. | [6](Test-Six) |
 | 6 | Create an AD security group called linux-admins.  Members of this group should be able to sudo to root on one of your Linux systems (this has some implied sub-requirements). | [1](./test-one) |
 | 7 | Install docker and a wiki/application of your choice on docker. (NOT WORDPRESS!) | [5.1](Test-Five#51-test-procedure) |
-| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | X |
-| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | X |
-| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | X |
+| 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [7.1](Test-Seven#71-test-procedure) |
+| 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [7.2](Test-Seven#72-test-procedure) |
+| 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [7.3](Test-Seven#73-test-procedure) |
 | 11 | Use Ansible to install an apt-package. | [4](Test-Four) |
 | 12 | Use Ansible to install a yum package. | [2](Test-Two) |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [4](Test-Four) |
