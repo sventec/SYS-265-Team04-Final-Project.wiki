@@ -26,14 +26,12 @@ Sign back in, and all domain computers and users wallpapers should be changed to
 
 ## 7.3: Test Procedure
 
-1. In **Server Manager on MGMT01**, under the **tools** dropdown menu click **Active Directory users and Computers**. 
+1.On any user account, right click the desktop, and create a new .txt file, name it TestFile
 
-2. Under **Users**, right click, and **create a new user**. Give that User and _username and password, and save._
+2. Open a command prompt, and issue a gpupdate /force, then type logoff
 
-3. On a _workstation_, open a command prompt, and type `gpupdate /force`. Once that completes, type `logoff`.
+3. Log back into the same account. Open file explorer, and navigate to the shared folder (dfsshare) 
 
-4. Log on as the **new user account** just created, and navigate to **File Explorer -> Shared DFS folder in the Network Drive.** 
-
-5. Inside this folder should be all _User Profiles_, including an entry folder with your new username and account. 
+4. click on your User Profile, and click Desktop. The new .txt file should be there. 
 
 _You should be able to access your account and your user account folder only. If this works, then the Group Policy redirecting user profiles inside the DFS shared folder is working!_
