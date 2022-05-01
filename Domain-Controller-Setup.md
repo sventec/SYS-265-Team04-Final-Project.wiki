@@ -55,3 +55,13 @@ At this point initial setup of DC1 and DC2 is complete. Proceed with the install
 ## Final Configuration
 
 After MGMT1 is configured and DC1 & DC2 have been added to Server Manager, promote DC2 to a domain controller within Server Manager if prompted. The default settings can be used, but be sure to set a secure DSRM password.
+
+## SSH Server Installation
+
+For management via Ansible, an SSH server must be installed and configured on both DC1 and DC2. Enter the following PowerShell commands on each machine to install and start OpenSSH Server:
+
+```powershell
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+```
