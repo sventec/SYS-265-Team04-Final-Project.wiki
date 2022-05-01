@@ -42,3 +42,15 @@ To allow the `linux-admins` security group to sudo on this box, as detailed in t
 ```
 
 As done previously in SYS-265, use Active Directory Users and Computers to ensure that the linux-admins group has been created, and assign it to the named admin user.
+
+## Installing Apache via Ansible
+
+Ansible and the relevant playbooks should already be setup, as per the [DHCP1, DHCP2](https://github.com/sventec/SYS-265-Team04-Final-Project/wiki/DHCP-Server-Setup#redundant-dhcp-configuration) (cloning the Ansible playbooks locally) and [MGMT2](Ubuntu-Server-Setup) build docs.
+
+Run the [util playbook](https://github.com/sventec/SYS-265-Team04-Final-Project/blob/main/util-playbook/util-playbook.yml) with the following command (run on **MGMT2**):
+
+```
+ansible-playbook -i hosts util-playbook.yml -k
+```
+
+Enter the password for `deployer`, and Apache will be installed and configured on util. Additionally, the required port will be allowed through the machine's firewall. Once setup has been complete, the default page can be viewed at `http://util-fosc.fosc.local/`.
