@@ -1,6 +1,6 @@
-# Initial Setup
+# MGMT02 Setup
 
-
+## Initial Setup
 
 Before we do anything, lets set the computer hostname to our liking 
 
@@ -18,7 +18,7 @@ Before we do anything, lets set the computer hostname to our liking
 
 run `hostname` to confirm the changed hostname
 
-## Netplan Configuration
+### Netplan Configuration
 
 Locate the **00-installer-config** file in the **/etc/netplan** folder 
 
@@ -40,7 +40,7 @@ _Save and quit the file_
 
 Escape* `;wq`
 
-## Test the Network Configuration
+### Test the Network Configuration
 
     i. Use the command `netplan try` you should get a warning saying system.md is stopping (_may need to use root access!_) 
 
@@ -50,7 +50,7 @@ Escape* `;wq`
 
     iv. Assuming your netplan configuration file uses a valid information, you should be able to ping IP's and hostnames **in and out** of your local network
 
-# Installing Ansible
+## Installing Ansible
 
 Install Ansible with the following command 
 
@@ -71,14 +71,3 @@ Create an **SSH authentication key** with the following command
 Using the created key and ssh **copy id command**, _send the key_ to the deployment computers/users you want
 
 `ssh-copy-id user@hostname-of-deployer`
-
-
-
-
-
-
-
-
-
-
-
