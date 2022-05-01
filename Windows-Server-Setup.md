@@ -65,6 +65,15 @@ _The computer should now be able to ping other devices on your network by IP and
 2. Before you are able to create reverse lookups for these machines we need to create a zone. To do so enter the appropriate Zone IP.
 3. Then you can simply create the reverse lookups by going into each forward lookup and unchecking (applying) and rechecking (applying) the "Update the Associated PTR Record". If this does not work you will have to manually create them in the reverse lookup folder.
 
+## SSH Server Installation
+
+For management via Ansible, an SSH server must be installed and configured on MGMT1. Enter the following PowerShell commands on each machine to install and start OpenSSH Server:
+
+```powershell
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+```
 
 ## Group Policy Setup/Configuration
 
