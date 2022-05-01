@@ -44,4 +44,4 @@ Once Docker has been installed, we can install and start an application that run
 docker run -d --name cockpit -p 8080:80 agentejo/cockpit
 ```
 
-Cockpit can then be accessed from a web browser at `http://docker-fosc/`.
+Cockpit can then be accessed from a web browser at `http://docker01-fosc:8080/`. The default credentials are: `admin:admin`, be sure to change them on first login.
