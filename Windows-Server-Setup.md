@@ -67,7 +67,7 @@ _The computer should now be able to ping other devices on your network by IP and
 
 ## SSH Server Installation
 
-For management via Ansible, an SSH server must be installed and configured on MGMT1. Enter the following PowerShell commands on each machine to install and start OpenSSH Server:
+For management via Ansible, an SSH server must be installed and configured on MGMT1. Enter the following PowerShell commands on the machine to install and start OpenSSH Server:
 
 ```powershell
 Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
