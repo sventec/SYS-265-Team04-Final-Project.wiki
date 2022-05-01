@@ -26,12 +26,12 @@ Sign back in, and all domain computers and users wallpapers should be changed to
 
 ## 7.3: Test Procedure
 
-1.On any user account, right click the desktop, and create a new .txt file, name it TestFile
+1. On any user account, **right click**the desktop, and create a new _.txt_ file, name it _TestFile_
 
-2. Open a command prompt, and issue a gpupdate /force, then type logoff
+2. Open a command prompt, and issue a `gpupdate /force`, then type `logoff`
 
-3. Log back into the same account. Open file explorer, and navigate to the shared folder (dfsshare) 
+3. Log back into the same account. **Open file explorer, and navigate to the shared folder (dfsshare) **
 
-4. click on your User Profile, and click Desktop. The new .txt file should be there. 
+4. click on your **User Profile**, and click **Desktop**. The new .txt file should be there. 
 
 _You should be able to access your account and your user account folder only. If this works, then the Group Policy redirecting user profiles inside the DFS shared folder is working!_
