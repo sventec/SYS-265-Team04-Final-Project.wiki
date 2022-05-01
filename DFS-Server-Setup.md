@@ -45,3 +45,13 @@ Following this, restart each DFS to apply the hostname changes.
 5. Leave 'Full Mesh' selected.
 6. Everything should return green checks at the end.
 7. These should now all be accessible via your workstation.
+
+## SSH Server Installation
+
+For management via Ansible, an SSH server must be installed and configured on both DFS1 and DFS2. Enter the following PowerShell commands on each machine to install and start OpenSSH Server:
+
+```powershell
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+```
