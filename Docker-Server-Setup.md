@@ -1,4 +1,4 @@
-# Initial Setup
+## Initial Setup
 
 Before doing anything Docker-related the box needs to be configured.
 
@@ -23,3 +23,25 @@ Before doing anything Docker-related the box needs to be configured.
 4. Confirm the changes worked by entering, "ip a"
 5. Now set the hostname by editing **"/etc/hostname"**, and check if the old hostname appears in **"/etc/hosts"**. If it does change this to the new hostname. To be safe run, **sudo hostnamectl set-hostname** _new-hostname_.
 6. Now that this has been set restart the machine to apply the hostname change. To do so run, **sudo systemctl reboot**
+
+## Installing Docker
+
+On the docker machine, execute the following commands to add the Docker repository and package to the system:
+
+```bash
+sudo apt update
+sudo apt install -y apt-transport-https ca-certificates curl software-properties-common
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+sudo apt install docker-ce
+```
+
+## Installing Application Using Docker
+
+Once Docker has been installed, we can install and start an application that runs from within a docker container on the machine. In this instance the service is Cockpit, but this can be substituted if desired.
+
+```bash
+docker run -d --name cockpit -p 8080:80 agentejo/cockpit
+```
+
+Cockpit can then be accessed from a web browser at `http://docker-fosc/`.
