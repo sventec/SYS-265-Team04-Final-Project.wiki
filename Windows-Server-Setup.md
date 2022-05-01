@@ -66,6 +66,75 @@ _The computer should now be able to ping other devices on your network by IP and
 3. Then you can simply create the reverse lookups by going into each forward lookup and unchecking (applying) and rechecking (applying) the "Update the Associated PTR Record". If this does not work you will have to manually create them in the reverse lookup folder.
 
 
+## Group Policy Setup/Configuration
+
+### Desktop background GPO Deployment 
+
+**1. Create a domain shared folder with the .jpg wallpaper embedded**
+
+    i. If not already created, create a new folder inside of the **C:\** drive called **WallpaperGPO**
+
+    ii. Place your .jpg image that you want as the background inside of the **C:\\WallpaperGPO** folder
+
+    iii. Right click the WallpaperGPO folder and navigate to the **sharing menu** inside of the folder properties
+
+    iv. Click **advanced settings**, and check off the box labeled share this folder. Enter a share name and create the share.
+
+2. Back inside the folder properties, click **share**. In the drop down menu type these _three groups_:
+
+  - _Domain Computers_ 
+  - _Domain Users_
+  - _Administrators_
+
+3. Hit check names box, the text should become underlined, then click add. Your table or selected objects should look similar to below:
+
+<img src="https://user-images.githubusercontent.com/71137013/166125610-6e5db38a-8358-45ba-a081-8483a8282638.png" width=450 height=150>
+
+***
+
+### Enable and Configure the Group Policy
+
+**_i._** Open the Server Manager
+
+**_ii._** Under the **tools** menu, select **Group Policy Management** 
+
+**_iii._** Navigate to the following directory: Domains,yourdomainname
+
+**_iv._** Right click your domain, and click **Create new GPO in this domain and link it here**; name it and save 
+
+<img src="https://user-images.githubusercontent.com/71137013/166126996-83df8884-4c0a-4a71-8252-0da8ac9e946a.png" width=200 height=200>
+
+***
+
+Your directory should now look similar to above
+
+Right click the new **Wallpaper GPO - edit - and open** the following directory:
+
+    User configuration - policies - admin templates - desktop - desktop - Desktop Wallpaper, then click edit policy setting 
+
+_**Turn on the Wallpaper Policy Setting**_
+
+_**i.** Check the box to enable the policy setting and enter the shared path of the wallpaper .jpg from earlier_
+
+<img src="https://user-images.githubusercontent.com/71137013/166127099-11a89e67-f774-4a6c-ad07-3d1684397ce5.png" width=200 height=200>
+
+_**ii.** Click apply and okay_
+
+***
+
+A corporate wallpaper should now be applied to all domain users, computers and admins!
+
+
+
+
+
+
+
+
+
+
+
+
 
 
  
