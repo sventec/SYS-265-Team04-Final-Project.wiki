@@ -80,12 +80,3 @@ If it hasn't already been completed via another build doc, clone the Ansible pla
 git clone https://github.com/sventec/SYS-265-Team04-Final-Project.git
 cd SYS-265-Team04-Final-Project
 ```
-
-## Bootstrapping Windows Machines
-
-Finally, after OpenSSH has been configured on all target machines (build docs for other machines are fully complete), a bootstrapping playbook must be run to install Python on all the Windows targets. This allows Ansible to interact with the targets, as Python is a prerequisite for all modules other than the `raw` and `script` modules. Perform the following:
-
-```
-cd other-reqs-playbook/
-ansible-playbook -i hosts bootstrap-python.yml -k
-```
