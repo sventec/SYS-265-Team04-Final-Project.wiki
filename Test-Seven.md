@@ -1,4 +1,4 @@
-# Test Seven
+# Test Seven - Group Policy Configurations
 
 Test Seven is a test of Group Policy applying a corporate wallpaper to WKS1, WKS2, and MGMT1
 
