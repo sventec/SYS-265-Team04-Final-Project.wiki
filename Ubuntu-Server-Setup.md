@@ -87,5 +87,5 @@ Finally, after OpenSSH has been configured on all target machines (build docs fo
 
 ```
 cd other-reqs-playbook/
-ansible-playbook -i hosts bootstrap-python.yml -k windows
+ansible-playbook -i hosts bootstrap-python.yml -k
 ```
