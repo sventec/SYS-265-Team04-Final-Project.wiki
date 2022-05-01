@@ -131,6 +131,23 @@ _**ii.** Click apply and okay_
 
 A corporate wallpaper should now be applied to all domain users, computers and admins!
 
+### Remote Desktop GPO Deployment  
+
+Open the Local Group Policy Editor, and expand into _Computer Configuration >> Administrative Templates >> Windows Components >> Remote Desktop Services >> Remote Desktop Session Host >> Connections_. 
+
+    i. In the menu on the right, click Allow users to connect remotely using Remote Desktop Services. 
+
+    ii. Select Enabled and click Apply if you want to enable Remote Desktop.
+
+    iii. Click on your new GPO , and under the Security Filtering, add any computers or users to include in the Group Policy 
+
+<img src="https://user-images.githubusercontent.com/71137013/166159052-9056e451-e406-48ba-a01b-0c323d54bad3.png" width=300 height=150>
+
+    iv. Go into a command prompt and issue a "gpupdate /force - logout - re-login 
+
+Remote Desktop is now enabled on the specified computers!
+
+
 
 
 
