@@ -90,8 +90,6 @@ _The computer should now be able to ping other devices on your network by IP and
 
 <img src="https://user-images.githubusercontent.com/71137013/166125610-6e5db38a-8358-45ba-a081-8483a8282638.png" width=450 height=150>
 
-***
-
 ### Enable and Configure the Group Policy
 
 **_i._** Open the Server Manager
@@ -103,8 +101,6 @@ _The computer should now be able to ping other devices on your network by IP and
 **_iv._** Right click your domain, and click **Create new GPO in this domain and link it here**; name it and save 
 
 <img src="https://user-images.githubusercontent.com/71137013/166126996-83df8884-4c0a-4a71-8252-0da8ac9e946a.png" width=200 height=200>
-
-***
 
 Your directory should now look similar to above
 
@@ -120,7 +116,7 @@ _**i.** Check the box to enable the policy setting and enter the shared path of 
 
 _**ii.** Click apply and okay_
 
-***
+
 
 A corporate wallpaper should now be applied to all domain users, computers and admins!
 
