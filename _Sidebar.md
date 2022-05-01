@@ -8,6 +8,7 @@
   - [Test 4](Test-Four)
   - [Test 5](Test-Five)
   - [Test 6](Test-Six)
+  - [Test 7](Test-Seven)
 - [Build Docs](Build-Docs)
   - [Network Diagram](Build-Docs#network-diagram)
   - [FW1](Firewall-Setup)
