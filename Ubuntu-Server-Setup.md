@@ -38,7 +38,7 @@ Using **vim and root privileges**, configure the following in the _netplan confi
 
 _Save and quit the file_ 
 
-Escape* `;wq`
+Escape* `:wq`
 
 ### Test the Network Configuration
 
