@@ -20,7 +20,7 @@ Sign back in, and all domain computers and users wallpapers should be changed to
 
 1. Navigate to **Group Policy Management** in the **tools** dropdown bar on the **Server Manager**. Ensure the _Remote Desktop Users_ GPO is present in your _domain menu_, is **enabled**, and the is activated for **WKS1 and WKS2.**
 
-2. Attempt an RDP Session between **WKS1 and WKS2 using hostname**, and domain admin**** credentials. 
+2. Attempt an RDP Session between **WKS1 and WKS2 using _hostname_, and _domain admin_ credentials. 
 
 3. If the RDP session is successful then the RDP GPO is performing its policy duty.
 
